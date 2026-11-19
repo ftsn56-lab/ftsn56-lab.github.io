@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animal Shorts Automation</title>
+<meta name="description" content="Animal Shorts Automation は、運営者本人が自分の YouTube チャンネルへ動物雑学の Shorts を限定公開でアップロードするための個人用ツールです。">
+<style>
+  :root { --text:#1f2328; --muted:#57606a; --bg:#ffffff; --card:#f6f8fa; --line:#d0d7de; --link:#0969da; }
+  @media (prefers-color-scheme: dark) { :root { --text:#e6edf3; --muted:#9198a1; --bg:#0d1117; --card:#161b22; --line:#30363d; --link:#4493f8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { font-size: 1.6rem; line-height: 1.35; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  .lang { margin-top: 48px; padding-top: 16px; border-top: 2px solid var(--line); }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Animal Shorts Automation</h1>
+  <p class="sub">個人用 YouTube Shorts 自動投稿ツール ／ Personal YouTube Shorts upload tool ・ <a href="#en">English</a></p>
+
+  <section>
+    <div class="card">
+      Animal Shorts Automation は、運営者（個人）が<strong>自分の YouTube チャンネルへ自分の動画をアップロードするためだけに</strong>使う個人用ツールです。
+      一般の方への提供・販売はしていません。運営者以外の Google アカウントで使うことはありません。
+    </div>
+
+    <h2>対象のチャンネル</h2>
+    <p>運営者本人が所有する2つの YouTube チャンネルで使います。</p>
+    <ul>
+      <li>日本語で動物の雑学を紹介する YouTube Shorts チャンネル</li>
+      <li>英語で動物・自然の雑学を紹介する YouTube Shorts チャンネル</li>
+    </ul>
+
+    <h2>ツールでできること</h2>
+    <ul>
+      <li>運営者が制作・確認した動画を、YouTube Data API を使って運営者自身のチャンネルへ<strong>限定公開（unlisted）</strong>でアップロードします。</li>
+      <li>送信の前に、アップロード先が正しいチャンネルかを確認します。</li>
+      <li>アップロードした動画の処理状況と公開設定を確認し、二重投稿を防ぎます。</li>
+    </ul>
+    <p>一般公開・公開予約・動画の編集・削除は、このツールでは行いません（運営者が YouTube Studio で手動で行います）。</p>
+
+    <h2>Google アカウントへのアクセス</h2>
+    <p>このツールが Google に求める権限は次の2つだけです。</p>
+    <ul>
+      <li><code>youtube.upload</code>：動画のアップロード</li>
+      <li><code>youtube.readonly</code>：チャンネル情報と、アップロードした動画の状態の確認</li>
+    </ul>
+    <p>取得したデータの扱いは <a href="privacy.html">プライバシーポリシー</a> をご覧ください。</p>
+  </section>
+
+  <section class="lang" id="en" lang="en">
+    <h2>About Animal Shorts Automation</h2>
+    <div class="card">
+      Animal Shorts Automation is a personal tool used only by its individual owner to upload the owner's own videos
+      to the owner's own YouTube channels. It is not offered or sold to the public, and it is never used with anyone
+      else's Google account.
+    </div>
+
+    <h2>Channels</h2>
+    <p>It is used with two YouTube channels owned by the owner:</p>
+    <ul>
+      <li>a Japanese-language YouTube Shorts channel about animal trivia</li>
+      <li>an English-language YouTube Shorts channel about animal and nature trivia</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Uploads videos that the owner has produced and reviewed to the owner's own channels as <strong>unlisted</strong> videos via the YouTube Data API.</li>
+      <li>Confirms the upload target is the correct channel before sending.</li>
+      <li>Checks the processing and privacy status of uploaded videos to prevent duplicate uploads.</li>
+    </ul>
+    <p>Publishing, scheduling, editing and deleting videos are not done by this tool; the owner does them manually in YouTube Studio.</p>
+
+    <h2>Access to your Google account</h2>
+    <p>The tool requests only two scopes: <code>youtube.upload</code> (upload videos) and <code>youtube.readonly</code> (read channel information and the status of uploaded videos).
+    See the <a href="privacy.html#en">Privacy Policy</a> for how data is handled.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">プライバシーポリシー / Privacy Policy</a><br>
+    連絡先 / Contact: <a href="mailto:ftsnahachi56@gmail.com">ftsnahachi56@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
