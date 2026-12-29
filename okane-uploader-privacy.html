@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>退職とお金チャンネル投稿ツール プライバシーポリシー</title>
+<meta name="description" content="退職とお金チャンネル投稿ツールのプライバシーポリシー。Googleユーザーデータの取得、利用、保存、共有、削除について説明します。">
+<style>
+  :root { --text:#1f2328; --muted:#57606a; --bg:#ffffff; --card:#f6f8fa; --line:#d0d7de; --link:#0969da; }
+  @media (prefers-color-scheme: dark) { :root { --text:#e6edf3; --muted:#9198a1; --bg:#0d1117; --card:#161b22; --line:#30363d; --link:#4493f8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.75 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { font-size: 1.6rem; line-height: 1.35; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  .lang { margin-top: 48px; padding-top: 16px; border-top: 2px solid var(--line); }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  code { overflow-wrap: anywhere; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシーポリシー / Privacy Policy</h1>
+  <p class="sub">退職とお金チャンネル投稿ツール ・ 制定日 / Effective date: 2026-12-30 ・ <a href="#en">English</a></p>
+  <section>
+<h2>1. このツールについて</h2>
+    <p>退職とお金チャンネル投稿ツール（以下「本ツール」）は、運営者（個人）が自分の動画を自分の YouTube チャンネルへアップロードするためだけに使う個人用ツールです。本ツールは運営者の Windows PC 上で動作し、運営者はデータを集めるためのサーバーを持っていません。</p>
+    <h2>2. YouTube API サービスの利用</h2>
+    <p>本ツールは YouTube API サービス（YouTube Data API v3）を利用しています。利用には <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>が適用されます。Google によるデータの扱いは <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>をご覧ください。</p>
+    <h2>3. 取得する Google ユーザーデータ</h2>
+    <p>利用者がブラウザで Google アカウントにログインし、許可した場合に限り、次の2つの権限を使います。パスワードを本ツールが受け取ることはありません。</p>
+    <ul>
+      <li><code>youtube.readonly</code>（読み取り）
+        <ul>
+          <li>チャンネルの ID、名前、アップロード動画一覧の ID</li>
+          <li>チャンネルの最近の動画（最大50本）のタイトルと動画 ID</li>
+          <li>アップロードした動画の公開範囲と処理状況（失敗・拒否の理由を含む）</li>
+        </ul>
+        YouTube からの応答には、チャンネルの説明文など関連する項目が含まれることがありますが、上記以外は利用も保存もしません。</li>
+      <li><code>youtube.upload</code>（送信）
+        <ul>
+          <li>利用者が承認した動画ファイルと、そのタイトル、概要欄、タグ、カテゴリ、言語、公開範囲、「子ども向けではない」の設定</li>
+          <li>サムネイル画像（設定を有効にした場合だけ。現在は無効）</li>
+        </ul></li>
+      <li>認証情報：上記の権限を使うために Google が発行するアクセストークンと更新用トークン</li>
+    </ul>
+    <p>コメント、視聴者の情報、収益、アナリティクス、Gmail、連絡先などは取得しません。</p>
+    <h2>4. 利用目的</h2>
+    <p>取得したデータは、次の目的だけに使います。</p>
+    <ul>
+      <li>投稿先が登録したチャンネルと一致するかの確認</li>
+      <li>同じ動画の二重投稿の防止</li>
+      <li>承認された動画のアップロードと、その結果の確認</li>
+      <li>連携の維持（トークンの更新）と期限の表示</li>
+      <li>許可が有効かの定期的な確認と、保存した情報の更新</li>
+    </ul>
+    <h2>5. 保存するデータと保護</h2>
+    <p>次のデータを、運営者の PC 内のファイルに保存します。本ツールには、これらを外部のサーバーへ保存する機能はありません。</p>
+    <ul>
+      <li>認証情報：トークンと、連携した日時・期限の記録。設定を戻すためのバックアップを含みます</li>
+      <li>投稿先チャンネルの ID と名前</li>
+      <li>投稿履歴：動画のファイル名とハッシュ値、タイトル、チャンネル ID、動画 ID、URL、投稿の状態、公開範囲、サムネイルの状態、更新日時</li>
+      <li>定期確認の日時と結果</li>
+    </ul>
+    <p>最近の動画の一覧は照合のために一時的に使うだけで、一覧としては保存しません。</p>
+    <p>Google との通信は HTTPS で暗号化されます。トークンと OAuth クライアントの情報は、バックアップも含めて、Windows のデータ保護機能（DPAPI）で暗号化して保存します。同じ PC の同じ Windows アカウントでだけ読み取れます。チャンネルの情報、投稿履歴、連携や確認の日時は暗号化していませんが、運営者の PC の中だけに保存します。トークンを画面に表示したり、公開したりすることはありません。</p>
+    <h2>6. 第三者への提供・共有</h2>
+    <ul>
+      <li>Google ユーザーデータを販売しません。広告、信用調査、融資の判断にも使いません。</li>
+      <li>本ツールがデータを送る相手は、アップロードと認証のための Google（YouTube）だけです。</li>
+      <li>運営者は、本ツールの開発・保守・操作に AI 開発支援サービス（Anthropic の Claude）を使うことがあります。その際、チャンネル名、チャンネル ID、動画 ID、タイトル、公開範囲、処理状況などが、作業に必要な範囲で同サービスで処理されることがあります。トークンなどの認証情報は渡しません。</li>
+      <li>Google ユーザーデータを、AI モデルを学習・開発する目的で使ったり、提供したりすることはありません。</li>
+      <li>法令により必要な場合は、その範囲で開示することがあります。</li>
+      <li>本ツールは、第三者のコンテンツや広告を表示しません。</li>
+    </ul>
+    <div class="card">本ツールによる Google API から受け取った情報の利用、および他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定的使用の要件を含む）に従います。</div>
+    <h2>7. 保存期間</h2>
+    <ul>
+      <li>認証情報は、連携を使っている間だけ保存します。</li>
+      <li>YouTube から取得した情報（チャンネルの ID と名前、動画 ID、URL、公開範囲）は、本ツールが約1週間ごとに自動で YouTube に接続し、許可が有効かを確認して最新の内容に更新します。YouTube から削除された動画の情報は、このときに削除します。</li>
+      <li>許可が無効になり、そのまま更新できない場合は、最後の確認から30日以内にトークンとこれらの情報を自動で削除します。</li>
+      <li>自動の確認は PC の使用中に動きます。長い間 PC を使わなかった場合は、次に使ったときに確認します。通信エラーなどで確認できない場合は、毎日再試行します。</li>
+      <li>運営者自身が作った記録（動画のファイル名とハッシュ値、タイトル、投稿の状態と日時など）は、二重投稿を防ぐため、運営者が不要と判断するまで保存します。</li>
+    </ul>
+    <h2>8. アクセスの取り消しとデータの削除</h2>
+    <ul>
+      <li><strong>本ツールでの解除：</strong>本ツールの連携解除機能を使うと、Google に許可の取り消しを伝えたうえで、保存したトークン（バックアップを含む）と、YouTube から取得した情報をすぐに削除します。</li>
+      <li><strong>Google のページでの取り消し：</strong><a href="https://security.google.com/settings/security/permissions">Google のセキュリティ設定ページ</a>から、いつでも本ツールの許可を取り消せます。取り消すと、本ツールは YouTube に接続できなくなります。</li>
+      <li><strong>Google のページで取り消した後のデータ：</strong>上の連携解除機能で、すぐに削除できます。使わなかった場合も、「7. 保存期間」のとおり自動で削除します。</li>
+      <li><strong>削除の依頼：</strong>下記のメールアドレスで受け付け、7日以内に削除します。</li>
+      <li>PC 内のデータを削除しても、YouTube 上の動画や情報は削除されません。YouTube 上のデータは、YouTube Studio などで削除してください。</li>
+    </ul>
+    <h2>9. このウェブサイトについて</h2>
+    <p>このページは説明用の静的なページで、運営者は Cookie、アクセス解析、広告を設置していません。ページは GitHub Pages で配信しており、GitHub が閲覧者の IP アドレスなどを記録することがあります。詳しくは <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーに関する声明</a>をご覧ください。</p>
+    <h2>10. 変更</h2>
+    <p>内容を変える場合は、このページと日付を更新します。Google ユーザーデータの新しい使い方を加える場合は、使い始める前に改めて同意を求めます。</p>
+    <h2>11. お問い合わせ</h2>
+    <p>プライバシーに関するご質問、苦情、削除の依頼：<a href="mailto:ftsnahachi56@gmail.com">ftsnahachi56@gmail.com</a></p>
+  </section>
+  <section class="lang" id="en" lang="en">
+<h2>1. About this tool</h2>
+    <p>退職とお金チャンネル投稿ツール (the "Tool") is a personal tool used only by its individual owner to upload the owner's own videos to the owner's own YouTube channel. It runs on the owner's Windows PC. The owner operates no server that collects data.</p>
+    <h2>2. Use of YouTube API Services</h2>
+    <p>The Tool uses YouTube API Services (YouTube Data API v3). The <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> apply. For how Google handles data, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <h2>3. Google user data accessed</h2>
+    <p>Only after the user signs in to Google in a browser and grants access, the Tool uses two scopes. The Tool never receives the user's password.</p>
+    <ul>
+      <li><code>youtube.readonly</code>: the channel's ID, name and uploads-playlist ID; the titles and video IDs of up to 50 recent videos on the channel; and the privacy and processing status of uploaded videos, including failure or rejection reasons. YouTube's responses may contain related fields such as the channel description; the Tool does not use or store them.</li>
+      <li><code>youtube.upload</code>: sends the video file the user approved, with its title, description, tags, category, language, privacy setting and "not made for kids" setting, and a thumbnail image only if that option is on (currently off).</li>
+      <li>Credentials: the access and refresh tokens Google issues for these scopes.</li>
+    </ul>
+    <p>The Tool does not access comments, viewer data, revenue, analytics, Gmail or contacts.</p>
+    <h2>4. How the data is used</h2>
+    <p>Only to confirm the target channel, prevent duplicate uploads, upload approved videos and check the result, and maintain the connection (refreshing tokens and showing when it expires), and to periodically confirm authorization and refresh stored information.</p>
+    <h2>5. Storage and protection</h2>
+    <p>The following are stored in files on the owner's PC. The Tool has no function that stores them on an external server.</p>
+    <ul>
+      <li>Credentials: tokens and the date and expiry of the connection, including backups kept for rollback</li>
+      <li>The ID and name of the target channel</li>
+      <li>Upload history: file name and hash of the video, title, channel ID, video ID, URL, upload state, privacy setting, thumbnail state and update time</li>
+      <li>The date and result of periodic checks</li>
+    </ul>
+    <p>The list of recent videos is used temporarily for comparison and is not stored as a list.</p>
+    <p>Communication with Google is encrypted with HTTPS. Tokens and OAuth client information, including backups, are stored encrypted with Windows Data Protection (DPAPI) and can be read only by the same Windows account on the same PC. Channel information, upload history and connection or check dates are not encrypted, but are kept only on the owner's PC. Tokens are never displayed or published.</p>
+    <h2>6. Sharing</h2>
+    <ul>
+      <li>Google user data is never sold, and is never used for advertising, credit checks or lending decisions.</li>
+      <li>The Tool itself sends data only to Google (YouTube), for uploads and authentication.</li>
+      <li>The owner may use an AI development assistant (Claude by Anthropic) to develop, maintain and operate the Tool. In doing so, the channel name and ID, video IDs, titles, privacy settings and processing status may be processed by that service to the extent needed for the work. Tokens and other credentials are not provided to it.</li>
+      <li>Google user data is not used or provided for the purpose of training or developing AI models.</li>
+      <li>Data may be disclosed where required by law, to that extent.</li>
+      <li>The Tool does not serve third-party content or advertisements.</li>
+    </ul>
+    <div class="card">The Tool's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</div>
+    <h2>7. Retention</h2>
+    <ul>
+      <li>Credentials are kept only while the connection is in use.</li>
+      <li>For information obtained from YouTube (channel ID and name, video IDs, URLs and privacy settings), the Tool automatically connects to YouTube about once a week, confirms that access is still authorized and refreshes the information. Information about videos deleted from YouTube is deleted at that time.</li>
+      <li>If access is no longer authorized and the information cannot be refreshed, the Tool automatically deletes the tokens and this information within 30 days of the last successful check.</li>
+      <li>Automatic checks run while the PC is in use. If the PC has not been used for a long time, the check runs the next time it is used. If a check fails because of a network or similar error, it is retried daily.</li>
+      <li>Records created by the owner (file name and hash of the video, title, upload state and dates) are kept until the owner no longer needs them, to prevent duplicate uploads.</li>
+    </ul>
+    <h2>8. Revoking access and deleting data</h2>
+    <ul>
+      <li><strong>Disconnecting in the Tool:</strong> the Tool's disconnect function tells Google to revoke access, then immediately deletes the stored tokens (including backups) and the information obtained from YouTube.</li>
+      <li><strong>Revoking on Google's page:</strong> access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. The Tool can then no longer connect to YouTube.</li>
+      <li><strong>Data after revoking on Google's page:</strong> it can be deleted immediately with the disconnect function above. Otherwise it is deleted automatically as described in "7. Retention".</li>
+      <li><strong>Deletion requests:</strong> accepted at the email address below and completed within 7 days.</li>
+      <li>Deleting data on the PC does not delete videos or information on YouTube. Use YouTube Studio or another YouTube application for that.</li>
+    </ul>
+    <h2>9. This website</h2>
+    <p>These are static pages. The owner uses no cookies, analytics or advertising here. They are hosted on GitHub Pages, and GitHub may log visitors' IP addresses and similar data; see the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+    <h2>10. Changes</h2>
+    <p>Changes will be posted on this page with an updated date. Before using Google user data in a new way, the Tool will ask for consent again.</p>
+    <h2>11. Contact</h2>
+    <p>Privacy questions, complaints and deletion requests: <a href="mailto:ftsnahachi56@gmail.com">ftsnahachi56@gmail.com</a></p>
+  </section>
+  <footer><a href="okane-uploader.html">アプリ紹介 / Home</a> ・ <a href="okane-uploader-privacy.html">プライバシーポリシー / Privacy Policy</a> ・ <a href="okane-uploader-terms.html">利用規約 / Terms</a><br>お問い合わせ / Contact: <a href="mailto:ftsnahachi56@gmail.com">ftsnahachi56@gmail.com</a></footer>
+</main>
+</body>
+</html>
